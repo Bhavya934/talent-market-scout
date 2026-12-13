@@ -2,24 +2,32 @@
 
 ## Architecture
 
-A hiring manager needs to know what competing employers advertise and how much evidence supports a recommendation. I built a LangGraph StateGraph that turns a hiring question into a brief with links to individual postings. The command line and browser use the same graph.
+The browser and CLI share one LangGraph workflow. Typed state keeps the original hiring request, clarification answers, search attempts and posting IDs together so a reviewer can trace each finding to the ads behind it.
 
-Typed state carries the original request, clarification answers, search history and evidence between nodes. Pydantic validates data at each boundary. I separated interpretation, retrieval, analysis and reporting so a reviewer can trace a conclusion back to the search that produced it.
+```mermaid
+flowchart LR
+    A[Interpret] -->|Unclear| B[Ask recruiter]
+    B -->|Resume| A
+    A -->|Ready| C[Plan and fetch<br/>TheirStack ads]
+    C --> D[Parallel analysis<br/>and verification]
+    D -->|Sparse results| C
+    D --> E[Compute stats<br/>and build brief]
+```
 
-Gemini proposes title variants and calls a LangChain tool. Python checks the arguments against the plan and limits the number of records fetched from TheirStack. The graph distributes unique ads across parallel analysis batches. Gemini assesses semantic fit and suggests skills. Python checks negation, optional wording and remote residency limits before counting matches. Only confirmed ads contribute to statistics. Computing counts, pay quartiles and confidence rules in Python makes results reproducible for the same evidence.
+Gemini proposes job titles and calls a LangChain search tool. Python checks the arguments against the plan and caps retrieval. LangGraph distributes unique ads across parallel batches. Gemini assesses fit and extracts skills. Python checks the wording of each requirement and calculates skill frequencies, pay quartiles and confidence from confirmed matches. Pydantic validates the final brief.
 
 ## Human-in-the-loop
 
-“Engineer in Texas” leaves the discipline open. When Gemini identifies ambiguity that would change the search, a clarification node calls `interrupt()` with up to three questions. An in-memory checkpointer saves the graph state under a unique thread ID. `Command(resume=...)` returns the answer to that thread. I check proposed changes against the answer to preserve unrelated requirements. Two unresolved rounds stop the run.
+“Engineer in Texas” could mean several disciplines. The graph calls `interrupt()` with up to three questions and saves state under a thread ID. In the sample run, the scripted answer specified software engineering. `Command(resume=...)` continued the same thread, preserving the statewide search. Two unresolved rounds stop the run.
 
-The browser also pauses for plan approval before spending job credits. CLI users can opt into this step. Reviewers can adjust titles, location, dates and budgeted target. Keeping retrieval in a separate node avoids repeating a search when a review resumes.
+Browser users review titles, location, dates and target count before retrieval. CLI users can opt in. A separate retrieval node prevents the review step from repeating a paid search.
 
 ## Failure modes
 
-Sparse results can trigger up to two broader searches while mandatory checks remain in place. Incomplete descriptions can hide valid matches. I check both salary bounds against stated amounts. Unusual wording can hide restrictions. Semantic matching can also misinterpret specialized roles. Rate limits or failed batches can reduce coverage, so the brief flags incomplete evidence.
+Incomplete descriptions can hide qualifications or remote work restrictions. Sparse results can trigger two broader searches while mandatory requirements stay fixed. Failed batches reduce coverage, which the brief flags.
 
-In New York City, 12 of 15 confirmed Data Analyst ads mentioned SQL. Five comparable ads had a median of $82,000 per year. With pay available for only a third of the sample, I withheld a salary recommendation. The outlook flags borderline advertising pressure in new runs. Candidate availability and time to hire remain unknown. Restarting the server loses paused workflows.
+In New York City, 12 of 15 confirmed Data Analyst ads mentioned SQL. Only five had comparable pay. Their median was $82,000 per year, but coverage fell below the 50% threshold for recommending a salary band. Advertising activity alone cannot establish candidate availability or time to hire.
 
 ## What I would build next
 
-I would review false matches against recruiter-labelled examples, verify salary provenance across sources and compare outlook labels with actual hiring outcomes. For longer reviews, I would persist checkpoints with an explicit retention policy.
+I would compare matching decisions with recruiter labels and test the outlook against actual hiring outcomes. I would also persist checkpoints with a retention limit so reviewers could resume after a server restart.
