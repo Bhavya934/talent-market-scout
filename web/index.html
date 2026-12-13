@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talent Market Scout</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap top">
+<div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#174c41"/><path d="M23 8 18 19 7 24 13 13Z" fill="#dbf497"/><circle cx="15" cy="16" r="2" fill="#174c41"/></svg>Talent Market Scout</div>
+<span class="local">Local workspace</span>
+</div></header>
+<main class="wrap">
+<div role="alert" id="error" hidden></div>
+<button id="recover" hidden>Check request status</button>
+<div role="status" id="busy" hidden></div>
+<section id="home">
+<div class="hero">
+<div class="eyebrow">Hiring research</div>
+<h1>Explore a hiring market</h1>
+<p>Start with a role and location. Review the search before fetching job ads.</p>
+</div>
+<form id="request" class="card">
+<label for="query">Who are you hiring?</label>
+<textarea required id="query" maxlength="1000" placeholder="e.g. Senior data analyst in Bengaluru, hybrid"></textarea>
+<div class="controls">
+<label>Target ads<input type="number" id="target" min="1" max="375" required value="10"></label>
+<label>Record cap<input type="number" id="budget" min="1" max="375" required value="15"></label>
+<button class="primary">Build search plan →</button>
+</div>
+<small>Planning uses Gemini. The cap limits records returned by TheirStack across all searches.</small>
+<div class="memory"><label><input type="checkbox" id="use"> Use saved preferences</label><span id="saved">None saved</span><button type="button" id="forget" hidden>Forget</button></div>
+</form>
+<div class="sectionTitle"><h2>Sample briefs</h2><small>Saved runs · No API calls</small></div>
+<div class="samples">
+<button data-sample="clear" class="card"><span>Direct search ↗</span><strong>Data Analyst</strong>New York City, US</button>
+<button data-sample="ambiguous" class="card"><span>After clarification ↗</span><strong>Software Engineer</strong>Texas, US</button>
+</div>
+</section>
+<section id="dialog" hidden>
+<button class="back">← New request</button>
+<div id="stage" class="eyebrow"></div><h1 id="heading" tabindex="-1"></h1>
+<form id="pause" class="card"><div id="fields"></div><button id="approve" class="primary"></button></form>
+</section>
+<section id="report" hidden>
+<button class="back">← New request</button>
+<div id="label" class="eyebrow"></div><h1 id="title" tabindex="-1"></h1>
+<p id="summary"></p><div class="downloads"><button id="md">↓ Markdown</button><button id="json">↓ JSON</button></div>
+<div id="results"></div>
+</section>
+</main>
+</body></html>

@@ -1,0 +1,7 @@
+# Pinned direct imports for the tested Python 3.10 environment.
+langgraph==1.2.25
+langchain-core==1.7.7
+langchain-google-genai==4.4.3
+pydantic==2.14.4
+python-dotenv==1.2.4
+requests==2.34.2

@@ -1,0 +1,57 @@
+:root{font:16px/1.55 "Segoe UI",system-ui,sans-serif;color:#172f2b;background:#f5f7f3;--green:#155545;--line:#d9e1d9;--muted:#536960}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}body{padding-bottom:64px}header{background:white;border-bottom:1px solid var(--line)}
+.wrap{max-width:900px;margin:auto;padding:0 24px}.top,.brand,.sectionTitle,.controls,.memory,.downloads{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top,.sectionTitle{justify-content:space-between}.top{height:72px}.brand{font-size:18px;font-weight:700;letter-spacing:-.5px;gap:10px}
+.local,small,#saved{font-size:13px;color:var(--muted)}.local:before{content:"";display:inline-block;background:#35805e;border-radius:50%;width:8px;height:8px;margin-right:8px}
+.hero{margin:56px 0 26px}.eyebrow,.samples span{color:var(--green);font-size:12px;text-transform:uppercase;font-weight:700;letter-spacing:1.5px}
+h1{font:normal clamp(34px,5vw,52px)/1.15 Georgia,serif;letter-spacing:-1.5px;margin:8px 0 12px}h2{font-size:20px;letter-spacing:-.5px}
+p{color:var(--muted);max-width:740px}.card,details{background:white;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 3px 6px #153b2305}
+label,summary{display:block;font-size:14px;font-weight:600}input,textarea,select,button{font:inherit;color:inherit}
+input:not([type=checkbox]),textarea,select{display:block;width:100%;padding:11px 13px;border:1px solid #c7d2ca;background:#fcfdfb;border-radius:9px;margin:6px 0 0;font-size:16px;font-weight:400}
+input[type=checkbox]{accent-color:var(--green)}textarea{min-height:90px;resize:vertical}.controls{align-items:flex-end;margin:16px 0 10px}.controls label{width:125px}
+button,summary{cursor:pointer}button{border:1px solid var(--line);border-radius:10px;background:white;font-size:14px;font-weight:600;padding:10px 15px}
+button:hover{border-color:var(--green);color:var(--green)}button.primary{background:var(--green);padding:13px 22px;color:white;margin-left:auto;border:none}
+button.primary:hover{background:#103f34}button:disabled{opacity:.55;cursor:wait}.memory{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}
+#forget,.back{background:none;border:none;padding:0;color:var(--green)}.back{margin:30px 0}
+.sectionTitle{margin:32px 0 14px}.samples,.grid,.metrics{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.samples button{text-align:left;font-weight:400;color:var(--muted)}.samples strong{display:block;font-size:21px;color:#172f2b;margin:12px 0 2px}
+#pause,.downloads{margin:22px 0}#fields>*{margin-bottom:18px}.grid label{min-width:0}
+#error,#busy{margin:20px 0;padding:14px;background:#fce4dd;border-radius:12px}#busy{background:#e3efdf;position:sticky;top:10px;z-index:2;box-shadow:0 3px 12px #174c4114}
+#busy:before{content:"";display:inline-block;width:12px;height:12px;border:2px solid #adc6b0;border-top-color:var(--green);border-radius:50%;margin-right:10px;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#busy:before{animation:none}}
+input:disabled,textarea:disabled,select:disabled{color:#60726b}
+@media(min-width:621px) and (max-height:950px){.hero{margin:24px 0 18px}.card{padding:20px}.sectionTitle{margin:18px 0 12px}.back{margin:16px 0}#pause{margin:14px 0}.grid{gap:10px}}
+.metrics{grid-template-columns:repeat(4,1fr)}.metrics strong{display:block;font:32px Georgia;margin-top:8px}
+#report{overflow-wrap:anywhere}
+#report .back{margin-bottom:26px}
+#report #title{font-size:clamp(32px,4vw,44px);outline:none}
+#summary{font-size:18px;line-height:1.6;color:#172f2b;max-width:78ch}
+#results small,.coverage{color:var(--muted);font-size:14px}
+#results .outlook{background:#e3efdf;border-color:#c9dec4}
+#results .outlook h2{font:600 14px "Segoe UI",sans-serif;color:var(--green)}
+.signal{display:block;font:30px Georgia}
+#results .metrics .card{padding:15px 18px;color:var(--muted);font-size:14px}
+.metrics strong{color:#172f2b}
+.caution{padding:16px;margin-bottom:16px;background:#fff1d6;border-radius:12px;color:#654708}
+#results .actions>div{display:grid;grid-template-columns:160px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.amounts{display:flex;flex-wrap:wrap;gap:18px;margin:16px 0}
+.amounts div{flex:1 1 165px;padding:12px;background:#f5f7f3;border-radius:10px;font-size:14px}
+.amounts strong{display:block;font-size:18px}
+#results .card details{margin:10px 0 0;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;padding:10px 0 0}
+#results details summary{color:var(--green);font-weight:600;font-size:15px}
+#results details.fact summary{margin:0;grid-template-columns:minmax(0,1fr) 1fr 116px;align-items:center}
+#results details.fact summary span:first-child:before{content:"＋ ";color:var(--green)}
+#results details.fact[open] summary span:first-child:before{content:"− "}
+#results .fact summary span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.citations{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.citations a{padding:5px 10px;background:#eef5eb;border-radius:6px}
+#results li{padding:10px;scroll-margin-top:50px}
+#results li:focus{outline:2px solid var(--green)}
+@media(max-width:760px){#report .metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#results .actions>div{grid-template-columns:1fr;gap:4px}#results details.fact summary{grid-template-columns:minmax(0,1fr) 104px}.fact progress{display:none}}
+@media(max-width:460px){#summary{font-size:16px}#results .metrics .card{padding:12px}.metrics strong{font-size:26px}#report .downloads{gap:6px}.downloads button{padding:9px 11px}}
+#results .card,details{margin-bottom:14px;overflow-wrap:anywhere}#results h2{margin-bottom:10px}#results p{margin:8px 0}
+summary{font-size:16px}li{margin:8px 0}a{color:var(--green)}.skill{display:grid;grid-template-columns:1fr 1fr 110px;align-items:center;gap:12px;margin:10px 0}
+progress{accent-color:var(--green);width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+:focus-visible{outline:3px solid #5e9f87;outline-offset:2px}
+@media(max-width:620px){.wrap{padding:0 16px}.local{display:none}.card,details{padding:18px}.hero{margin-top:32px}.grid,.samples,.metrics{grid-template-columns:1fr}.controls label{flex:1}.primary{width:100%}.skill{grid-template-columns:1fr 95px}.skill progress{display:none}}

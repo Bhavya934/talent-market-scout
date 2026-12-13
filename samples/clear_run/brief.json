@@ -1,0 +1,1316 @@
+{
+  "summary": [
+    "The sample includes 15 confirmed Data Analyst ads from 13 identified employers in New York City, United States.",
+    "SQL appeared in 12 of 15 ads (80%).",
+    "The median across 5 comparable ads was $82,000 per year, but the evidence is too limited to recommend a band."
+  ],
+  "status": "completed",
+  "request": {
+    "role": "Data Analyst",
+    "location": "New York City, United States",
+    "seniority": null,
+    "work_mode": null,
+    "currency": "USD",
+    "country": "United States",
+    "country_code": "us",
+    "region": null,
+    "city": "New York City",
+    "required_skills": null,
+    "preferred_skills": null,
+    "exclusions": null,
+    "employment_type": null,
+    "minimum_years": null,
+    "maximum_years": null
+  },
+  "statistics": {
+    "retrieved_count": 25,
+    "duplicates_removed": 0,
+    "unique_count": 25,
+    "relevant_count": 15,
+    "analyzed_posting_ids": [
+      "theirstack:1038184125",
+      "theirstack:1037753967",
+      "theirstack:1039484081",
+      "theirstack:1037520061",
+      "theirstack:1037950662",
+      "theirstack:1034742451",
+      "theirstack:1037885968",
+      "theirstack:1039557267",
+      "theirstack:1037434922",
+      "theirstack:1036716672",
+      "theirstack:1038165047",
+      "theirstack:1036505089",
+      "theirstack:1035828260",
+      "theirstack:1036581022",
+      "theirstack:1038841172"
+    ],
+    "recency_days": 7,
+    "recent_count": 15,
+    "known_posting_dates": 15,
+    "usable_descriptions": 15,
+    "top_employers": [
+      {
+        "name": "Capgemini",
+        "posting_ids": [
+          "theirstack:1037520061",
+          "theirstack:1036581022"
+        ],
+        "count": 2,
+        "percentage": 13.33
+      },
+      {
+        "name": "NYU Langone Health",
+        "posting_ids": [
+          "theirstack:1037753967",
+          "theirstack:1037950662"
+        ],
+        "count": 2,
+        "percentage": 13.33
+      },
+      {
+        "name": "American Express",
+        "posting_ids": [
+          "theirstack:1035828260"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "CAPGEMINI SERVICE SAS",
+        "posting_ids": [
+          "theirstack:1038165047"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "City University of New York",
+        "posting_ids": [
+          "theirstack:1034742451"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      }
+    ],
+    "skills": [
+      {
+        "name": "SQL",
+        "posting_ids": [
+          "theirstack:1038184125",
+          "theirstack:1037753967",
+          "theirstack:1039484081",
+          "theirstack:1037520061",
+          "theirstack:1037950662",
+          "theirstack:1039557267",
+          "theirstack:1037434922",
+          "theirstack:1036716672",
+          "theirstack:1038165047",
+          "theirstack:1036505089",
+          "theirstack:1035828260",
+          "theirstack:1036581022"
+        ],
+        "count": 12,
+        "percentage": 80.0
+      },
+      {
+        "name": "Excel",
+        "posting_ids": [
+          "theirstack:1039484081",
+          "theirstack:1037520061",
+          "theirstack:1037950662",
+          "theirstack:1036716672",
+          "theirstack:1038165047"
+        ],
+        "count": 5,
+        "percentage": 33.33
+      },
+      {
+        "name": "PeopleSoft",
+        "posting_ids": [
+          "theirstack:1037950662",
+          "theirstack:1034742451",
+          "theirstack:1038841172"
+        ],
+        "count": 3,
+        "percentage": 20.0
+      },
+      {
+        "name": "Python",
+        "posting_ids": [
+          "theirstack:1037753967",
+          "theirstack:1036505089",
+          "theirstack:1035828260"
+        ],
+        "count": 3,
+        "percentage": 20.0
+      },
+      {
+        "name": "Snowflake",
+        "posting_ids": [
+          "theirstack:1039484081",
+          "theirstack:1039557267",
+          "theirstack:1036581022"
+        ],
+        "count": 3,
+        "percentage": 20.0
+      },
+      {
+        "name": "Data Modeling",
+        "posting_ids": [
+          "theirstack:1038184125",
+          "theirstack:1036581022"
+        ],
+        "count": 2,
+        "percentage": 13.33
+      },
+      {
+        "name": "Machine Learning",
+        "posting_ids": [
+          "theirstack:1037753967",
+          "theirstack:1035828260"
+        ],
+        "count": 2,
+        "percentage": 13.33
+      },
+      {
+        "name": "Streamlit",
+        "posting_ids": [
+          "theirstack:1039557267",
+          "theirstack:1036505089"
+        ],
+        "count": 2,
+        "percentage": 13.33
+      },
+      {
+        "name": "Alteryx",
+        "posting_ids": [
+          "theirstack:1037950662"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Analytical Skills",
+        "posting_ids": [
+          "theirstack:1038184125"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "BigQuery",
+        "posting_ids": [
+          "theirstack:1036716672"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "classification",
+        "posting_ids": [
+          "theirstack:1035828260"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "clinical natural language processing",
+        "posting_ids": [
+          "theirstack:1037753967"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "clustering",
+        "posting_ids": [
+          "theirstack:1035828260"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Collibra",
+        "posting_ids": [
+          "theirstack:1036581022"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Communication",
+        "posting_ids": [
+          "theirstack:1038184125"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Data Analytics",
+        "posting_ids": [
+          "theirstack:1038184125"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Data Governance",
+        "posting_ids": [
+          "theirstack:1039484081"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "data lineage",
+        "posting_ids": [
+          "theirstack:1039484081"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Data Quality",
+        "posting_ids": [
+          "theirstack:1039484081"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Data tracing Lineage",
+        "posting_ids": [
+          "theirstack:1037520061"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Data Vault 2.0",
+        "posting_ids": [
+          "theirstack:1037885968"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "ELT",
+        "posting_ids": [
+          "theirstack:1037885968"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Financial DMN Expertise",
+        "posting_ids": [
+          "theirstack:1036581022"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "GA4",
+        "posting_ids": [
+          "theirstack:1036716672"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Google Tag Manager",
+        "posting_ids": [
+          "theirstack:1036716672"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Informatica Ref360",
+        "posting_ids": [
+          "theirstack:1037885968"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Looker",
+        "posting_ids": [
+          "theirstack:1036505089"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Looker Studio",
+        "posting_ids": [
+          "theirstack:1036716672"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Oracle",
+        "posting_ids": [
+          "theirstack:1036581022"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "physical data models",
+        "posting_ids": [
+          "theirstack:1037520061"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "regression",
+        "posting_ids": [
+          "theirstack:1035828260"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Statistics",
+        "posting_ids": [
+          "theirstack:1038184125"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      },
+      {
+        "name": "Tableau",
+        "posting_ids": [
+          "theirstack:1036505089"
+        ],
+        "count": 1,
+        "percentage": 6.67
+      }
+    ],
+    "compensation": {
+      "currency": "USD",
+      "period": "year",
+      "sample_size": 5,
+      "supporting_posting_ids": [
+        "theirstack:1037520061",
+        "theirstack:1034742451",
+        "theirstack:1036716672",
+        "theirstack:1035828260",
+        "theirstack:1036581022"
+      ],
+      "disclosed_count": 5,
+      "predicted_count": 0,
+      "disclosure_percentage": 33.33,
+      "individual_observation": null,
+      "exclusions": {
+        "No usable pay information": [
+          "theirstack:1038184125",
+          "theirstack:1037753967",
+          "theirstack:1037950662",
+          "theirstack:1039557267",
+          "theirstack:1038841172"
+        ],
+        "Unverified origin": [
+          "theirstack:1039484081",
+          "theirstack:1037885968",
+          "theirstack:1037434922",
+          "theirstack:1038165047",
+          "theirstack:1036505089"
+        ]
+      },
+      "p25": 80000.0,
+      "median": 82000.0,
+      "p75": 110000.0
+    }
+  },
+  "insights": [
+    {
+      "finding": "15 of 15 dated ads appeared in the past week. These ads listed 13 distinct employer names. The top 3 employers accounted for 5 of 15 ads (33.33%). Retrieval stopped at the 25-record limit.",
+      "confidence": "Medium",
+      "confidence_reason": "15 supporting ads across 13 known employers. 15 of 15 relevant ads had a posting date. Below the 30-ad threshold for high confidence.",
+      "supporting_count": 15,
+      "evidence_ids": [
+        "theirstack:1038184125",
+        "theirstack:1037753967",
+        "theirstack:1039484081",
+        "theirstack:1037520061",
+        "theirstack:1037950662",
+        "theirstack:1034742451",
+        "theirstack:1037885968",
+        "theirstack:1039557267",
+        "theirstack:1037434922",
+        "theirstack:1036716672",
+        "theirstack:1038165047",
+        "theirstack:1036505089",
+        "theirstack:1035828260",
+        "theirstack:1036581022",
+        "theirstack:1038841172"
+      ]
+    },
+    {
+      "finding": "SQL appeared in 12 of 15 ads (80%).",
+      "confidence": "Medium",
+      "confidence_reason": "12 supporting ads across 10 known employers. 15 of 15 relevant ads had a description. Below the 30-ad threshold for high confidence.",
+      "supporting_count": 12,
+      "evidence_ids": [
+        "theirstack:1038184125",
+        "theirstack:1037753967",
+        "theirstack:1039484081",
+        "theirstack:1037520061",
+        "theirstack:1037950662",
+        "theirstack:1039557267",
+        "theirstack:1037434922",
+        "theirstack:1036716672",
+        "theirstack:1038165047",
+        "theirstack:1036505089",
+        "theirstack:1035828260",
+        "theirstack:1036581022"
+      ]
+    },
+    {
+      "finding": "Excel appeared in 5 of 15 ads (33.33%).",
+      "confidence": "Low",
+      "confidence_reason": "5 supporting ads across 5 known employers. 15 of 15 relevant ads had a description. Fewer than 10 observations.",
+      "supporting_count": 5,
+      "evidence_ids": [
+        "theirstack:1039484081",
+        "theirstack:1037520061",
+        "theirstack:1037950662",
+        "theirstack:1036716672",
+        "theirstack:1038165047"
+      ]
+    },
+    {
+      "finding": "PeopleSoft appeared in 3 of 15 ads (20%).",
+      "confidence": "Low",
+      "confidence_reason": "3 supporting ads across 3 known employers. 15 of 15 relevant ads had a description. Fewer than 10 observations. One employer supplies at least a third of the support.",
+      "supporting_count": 3,
+      "evidence_ids": [
+        "theirstack:1037950662",
+        "theirstack:1034742451",
+        "theirstack:1038841172"
+      ]
+    },
+    {
+      "finding": "Median advertised pay was $82,000 per year.",
+      "confidence": "Low",
+      "confidence_reason": "5 supporting ads across 4 known employers. 5 of 15 relevant ads had comparable pay. Fewer than 10 observations. Most ads lack this evidence. One employer supplies at least a third of the support.",
+      "supporting_count": 5,
+      "evidence_ids": [
+        "theirstack:1037520061",
+        "theirstack:1034742451",
+        "theirstack:1036716672",
+        "theirstack:1035828260",
+        "theirstack:1036581022"
+      ]
+    }
+  ],
+  "recommendations": {
+    "title_reason": "This wording appears in 11 of 15 confirmed titles.",
+    "pay_action": "Only 5 of 15 ads provided comparable pay, below the 50% coverage threshold. Validate the internal range against more local disclosures for the same level before publishing pay.",
+    "skill_action": "If the team uses SQL, describe a typical task involving it and keep supporting tools optional unless needed on day one.",
+    "hiring_action": "Compare the level and workplace expectations in ads from Capgemini and NYU Langone Health before finalizing the vacancy.",
+    "suggested_title": "Data Analyst",
+    "salary_band": null,
+    "priority_skills": [
+      "SQL",
+      "Excel"
+    ],
+    "evidence_ids": [
+      "theirstack:1038184125",
+      "theirstack:1037753967",
+      "theirstack:1039484081",
+      "theirstack:1037520061",
+      "theirstack:1037950662",
+      "theirstack:1034742451",
+      "theirstack:1037885968",
+      "theirstack:1039557267",
+      "theirstack:1037434922",
+      "theirstack:1036716672",
+      "theirstack:1038165047",
+      "theirstack:1036505089",
+      "theirstack:1035828260",
+      "theirstack:1036581022",
+      "theirstack:1038841172"
+    ],
+    "limitations": [
+      "No salary band recommended. Only 5 of 15 ads provided comparable pay, below the 50% coverage threshold."
+    ]
+  },
+  "hiring_outlook": {
+    "category": "Competitive",
+    "reason": "15/15 ads in the 28-day window appeared this week. The sample shows active advertising with limited evidence of unusually high or low pressure.",
+    "evidence_ids": [
+      "theirstack:1038184125",
+      "theirstack:1037753967",
+      "theirstack:1039484081",
+      "theirstack:1037520061",
+      "theirstack:1037950662",
+      "theirstack:1034742451",
+      "theirstack:1037885968",
+      "theirstack:1039557267",
+      "theirstack:1037434922",
+      "theirstack:1036716672",
+      "theirstack:1038165047",
+      "theirstack:1036505089",
+      "theirstack:1035828260",
+      "theirstack:1036581022",
+      "theirstack:1038841172"
+    ]
+  },
+  "run_notes": {
+    "analysis_date": "2026-12-13",
+    "record_cap": 25,
+    "analysis_warnings": [],
+    "omitted_ids": [],
+    "assessments": [
+      {
+        "posting_id": "theirstack:1038184125",
+        "title": "Data Analyst",
+        "location": "New York, NY",
+        "source_url": "https://www.linkedin.com/jobs/view/4500148543/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037647784",
+        "title": "Senior Associate, Data Analyst \u2013 Databricks, Power BI & Enterprise Analytics",
+        "location": "Buffalo, NY",
+        "source_url": "https://www.linkedin.com/jobs/view/4496675481/",
+        "status": "mismatch",
+        "reasons": [
+          "Location conflict"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037753967",
+        "title": "Senior Data Analyst - 100% Onsite",
+        "location": "New York, NY",
+        "source_url": "https://www.linkedin.com/jobs/view/4500544498/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1039484081",
+        "title": "Data Quality Analyst",
+        "location": "Hartford, CT; Pennsylvania Furnace, PA; New York, NY; Texas City, TX",
+        "source_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Data-Quality-Analyst_Req1637106",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037520061",
+        "title": "Business & Data Analyst",
+        "location": "New York, NY 10003",
+        "source_url": "https://www.capgemini.com/jobs/599839-en_US_SAPBTP/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037950662",
+        "title": "Data Analyst - Vendor Management - Locations",
+        "location": "New York, NY",
+        "source_url": "https://www.linkedin.com/jobs/view/4500537885/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1034742451",
+        "title": "Business Data and Reporting Analyst (Provisional)",
+        "location": "New York, NY",
+        "source_url": "https://cuny.jobs/BDAB855ED0F448F59A370FD6F2B8A330/job/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1036220470",
+        "title": "Data Analyst (Pharmacy)",
+        "location": "Manhasset, NY, US",
+        "source_url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs/preview/194411",
+        "status": "mismatch",
+        "reasons": [
+          "Location conflict"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037885968",
+        "title": "Senior Technical Data Analyst",
+        "location": "San Diego, CA; Chicago, IL; Seattle, WA; Santa Monica, CA; Los Angeles, CA; Colorado Springs, CO; New York, NY; Palo Alto, CA; Washington, DC; San Francisco, CA; Boston, MA; Reston, VA",
+        "source_url": "https://cooley.wd1.myworkdayjobs.com/Innovation/job/Senior-Technical-Data-Analyst_Req5308",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1035814114",
+        "title": "Data Analyst",
+        "location": "New York City Metropolitan Area",
+        "source_url": "https://www.linkedin.com/jobs/view/4500138884/",
+        "status": "mismatch",
+        "reasons": [
+          "Location conflict"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1035205244",
+        "title": "Data Analyst III Quality Strategy",
+        "location": "Remote-FL",
+        "source_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Data-Analyst-III-Quality-Strategy_1679595",
+        "status": "mismatch",
+        "reasons": [
+          "Location conflict"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1039557267",
+        "title": "Senior Data Analyst (Snowflake)",
+        "location": "New York City, NY",
+        "source_url": "https://www.careerjet.com/jobad/usa6c4b0944e17bfd5b08c8b86915502c7",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1035727834",
+        "title": "Data Analyst",
+        "location": "Jericho, NY, US",
+        "source_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7f25e354-08af-4d9e-9b2f-62f4774515ff&jobId=619089&selectedMenuKey=CurrentOpenings",
+        "status": "mismatch",
+        "reasons": [
+          "Location conflict"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037434922",
+        "title": "Data Analyst, Regulatory Operations",
+        "location": "Brooklyn, NY; New York, NY",
+        "source_url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Data-Analyst--Regulatory-Operations_JR6207-1",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1036716672",
+        "title": "Digital Data Analyst",
+        "location": "New York, NY 10012",
+        "source_url": "https://marcjacobs.applytojob.com/apply/3mlALx2LWc/Digital-Data-Analyst?source=INDE&~=",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1035790411",
+        "title": "Data Analyst",
+        "location": "Atlanta, GA, New York, NY, or Remote, USA",
+        "source_url": "https://job-boards.greenhouse.io/impiricus/jobs/5508778008",
+        "status": "mismatch",
+        "reasons": [
+          "Location conflict"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037440615",
+        "title": "Data Analyst III Quality Strategy",
+        "location": "Virtual / Travel",
+        "source_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Data-Analyst-III-Quality-Strategy_1679595",
+        "status": "mismatch",
+        "reasons": [
+          "Location conflict",
+          "Semantic relevance rejected"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1038165047",
+        "title": "Business & Data Analyst",
+        "location": "New York, NY, US",
+        "source_url": "https://careers.capgemini.com/job/New-York,-NY-Business-&-Data-Analyst-NY-10001/1465661733/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1038094029",
+        "title": "Associate Data Analyst",
+        "location": "Buffalo, NY",
+        "source_url": "https://www.linkedin.com/jobs/view/4500146462/",
+        "status": "mismatch",
+        "reasons": [
+          "Location conflict",
+          "Semantic relevance rejected"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1036505089",
+        "title": "Senior Data Analyst, Global Rider",
+        "location": "San Francisco, CA; New York City, NY",
+        "source_url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305348",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1035297728",
+        "title": "Data Analyst",
+        "location": "East Elmhurst, NY, United States",
+        "source_url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389931-data-analyst",
+        "status": "mismatch",
+        "reasons": [
+          "Location conflict"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1038414251",
+        "title": "WIC Data Analyst",
+        "location": "Bronx, NY, US",
+        "source_url": "https://recruiting.adp.com/srccsh/public/RTI.home?c=2169007&d=ExternalCareerSite&r=5001234475800",
+        "status": "mismatch",
+        "reasons": [
+          "Location conflict"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1035828260",
+        "title": "Senior Analyst-Data Science",
+        "location": "New York, NY",
+        "source_url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017933",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1036581022",
+        "title": "Senior Data Analyst",
+        "location": "New York, NY 10003",
+        "source_url": "https://www.capgemini.com/jobs/614249-en_US_SAPBTP/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1038841172",
+        "title": "Business Data and Reporting Analyst (Provisional)",
+        "location": "New York, NY",
+        "source_url": "https://www.linkedin.com/jobs/view/4501350390/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      }
+    ],
+    "original_request": "Data Analyst in New York City, United States. Any seniority and work mode. Report advertised pay in USD.",
+    "clarifications": [],
+    "search_attempts": [
+      {
+        "plan": {
+          "title_variants": [
+            "Data Analyst",
+            "Business Data Analyst",
+            "Data Reporting Analyst",
+            "Junior Data Analyst"
+          ],
+          "location": "New York City",
+          "country_code": "us",
+          "start_date": "2026-11-14",
+          "end_date": "2026-12-13",
+          "target_count": 21,
+          "work_mode": null,
+          "description_terms": null,
+          "country_wide": false,
+          "employment_filter": null
+        },
+        "provider": "TheirStack",
+        "status": "success",
+        "provider_total": 597,
+        "retrieved_count": 21,
+        "retry_count": 0,
+        "error": null
+      },
+      {
+        "plan": {
+          "title_variants": [
+            "Data Analyst",
+            "Business Data Analyst",
+            "Data Reporting Analyst",
+            "Junior Data Analyst"
+          ],
+          "location": "New York City",
+          "country_code": "us",
+          "start_date": "2026-10-15",
+          "end_date": "2026-12-13",
+          "target_count": 21,
+          "work_mode": null,
+          "description_terms": null,
+          "country_wide": false,
+          "employment_filter": null
+        },
+        "provider": "TheirStack",
+        "status": "success",
+        "provider_total": 1327,
+        "retrieved_count": 4,
+        "retry_count": 0,
+        "error": null
+      }
+    ],
+    "search_expansions": 1,
+    "postings_analyzed": 15,
+    "duplicates_removed": 0,
+    "assumptions": [
+      "Search 2 after too few confirmed matches. extended the window by 30 days.",
+      "Only confirmed ads contribute to market figures. Skill extraction covers up to six mentions in the first 4,000 characters.",
+      "Raw pay text is a disclosure proxy. Estimates, unverified amounts and one-sided pay are excluded from comparisons.",
+      "Use range midpoints and inclusive quartiles. Annual factors for weeks, biweeks, months and quarters are 52, 26, 12 and 4.",
+      "Keep hourly and daily pay separate. Use requested currency or largest comparable group without FX conversion."
+    ],
+    "warnings": [],
+    "limitations": [
+      "Ads indicate advertised demand. They cannot establish candidate supply, actual hires or time to hire.",
+      "A single opening may appear in multiple locations. This sample does not measure all vacancies.",
+      "Only 15 of 21 requested relevant postings were verified.",
+      "Ads with comparable pay may differ from those without it."
+    ]
+  },
+  "sources": [
+    {
+      "posting_id": "theirstack:1038184125",
+      "provider": "TheirStack",
+      "title": "Data Analyst",
+      "company": "Effant",
+      "source_url": "https://www.linkedin.com/jobs/view/4500148543/",
+      "posted_date": "2026-12-12",
+      "location": "New York, NY",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Analytical Skills",
+        "Data Analytics",
+        "Statistics",
+        "Data Modeling",
+        "Communication",
+        "SQL"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037753967",
+      "provider": "TheirStack",
+      "title": "Senior Data Analyst - 100% Onsite",
+      "company": "NYU Langone Health",
+      "source_url": "https://www.linkedin.com/jobs/view/4500544498/",
+      "posted_date": "2026-12-12",
+      "location": "New York, NY",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Python",
+        "SQL",
+        "machine learning",
+        "clinical natural language processing"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1039484081",
+      "provider": "TheirStack",
+      "title": "Data Quality Analyst",
+      "company": "Santander Consumer USA",
+      "source_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Data-Quality-Analyst_Req1637106",
+      "posted_date": "2026-12-12",
+      "location": "Hartford, CT; Pennsylvania Furnace, PA; New York, NY; Texas City, TX",
+      "salary": {
+        "minimum": 75000.0,
+        "maximum": 75000.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "unknown"
+      },
+      "salary_evidence": {
+        "salary_currency": "USD",
+        "min_annual_salary": 75000.0,
+        "max_annual_salary": 75000.0
+      },
+      "skill_mentions": [
+        "Data Quality",
+        "Data Governance",
+        "data lineage",
+        "Microsoft Excel",
+        "SQL",
+        "Snowflake"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037520061",
+      "provider": "TheirStack",
+      "title": "Business & Data Analyst",
+      "company": "Capgemini",
+      "source_url": "https://www.capgemini.com/jobs/599839-en_US_SAPBTP/",
+      "posted_date": "2026-12-12",
+      "location": "New York, NY 10003",
+      "salary": {
+        "minimum": 72000.0,
+        "maximum": 92000.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "employer_disclosed"
+      },
+      "salary_evidence": {
+        "salary_string_raw": "$72,000 - $92,000 a year",
+        "salary_currency": "USD",
+        "salary_period": "year",
+        "min_salary": 72000.0,
+        "max_salary": 92000.0,
+        "min_annual_salary": 72000.0,
+        "max_annual_salary": 92000.0
+      },
+      "skill_mentions": [
+        "SQL",
+        "excel",
+        "Data tracing Lineage",
+        "physical data models"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037950662",
+      "provider": "TheirStack",
+      "title": "Data Analyst - Vendor Management - Locations",
+      "company": "NYU Langone Health",
+      "source_url": "https://www.linkedin.com/jobs/view/4500537885/",
+      "posted_date": "2026-12-12",
+      "location": "New York, NY",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Excel",
+        "PeopleSoft",
+        "SQL",
+        "Alteryx"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1034742451",
+      "provider": "TheirStack",
+      "title": "Business Data and Reporting Analyst (Provisional)",
+      "company": "City University of New York",
+      "source_url": "https://cuny.jobs/BDAB855ED0F448F59A370FD6F2B8A330/job/",
+      "posted_date": "2026-12-11",
+      "location": "New York, NY",
+      "salary": {
+        "minimum": 44746.0,
+        "maximum": 44746.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "employer_disclosed"
+      },
+      "salary_evidence": {
+        "salary_string_raw": "$44,746 a year",
+        "salary_currency": "USD",
+        "salary_period": "year",
+        "min_salary": 44746.0,
+        "max_salary": 44746.0,
+        "min_annual_salary": 44746.0,
+        "max_annual_salary": 44746.0
+      },
+      "skill_mentions": [
+        "PeopleSoft"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037885968",
+      "provider": "TheirStack",
+      "title": "Senior Technical Data Analyst",
+      "company": "Cooley LLP",
+      "source_url": "https://cooley.wd1.myworkdayjobs.com/Innovation/job/Senior-Technical-Data-Analyst_Req5308",
+      "posted_date": "2026-12-11",
+      "location": "San Diego, CA; Chicago, IL; Seattle, WA; Santa Monica, CA; Los Angeles, CA; Colorado Springs, CO; New York, NY; Palo Alto, CA; Washington, DC; San Francisco, CA; Boston, MA; Reston, VA",
+      "salary": {
+        "minimum": 150000.0,
+        "maximum": 200000.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "unknown"
+      },
+      "salary_evidence": {
+        "salary_currency": "USD",
+        "min_annual_salary": 150000.0,
+        "max_annual_salary": 200000.0
+      },
+      "skill_mentions": [
+        "Data Vault 2.0",
+        "Informatica Ref360",
+        "ELT"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1039557267",
+      "provider": "TheirStack",
+      "title": "Senior Data Analyst (Snowflake)",
+      "company": "HAN Staffing",
+      "source_url": "https://www.careerjet.com/jobad/usa6c4b0944e17bfd5b08c8b86915502c7",
+      "posted_date": "2026-12-11",
+      "location": "New York City, NY",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Snowflake",
+        "Streamlit",
+        "SQL"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037434922",
+      "provider": "TheirStack",
+      "title": "Data Analyst, Regulatory Operations",
+      "company": "Etsy",
+      "source_url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Data-Analyst--Regulatory-Operations_JR6207-1",
+      "posted_date": "2026-12-11",
+      "location": "Brooklyn, NY; New York, NY",
+      "salary": {
+        "minimum": 126000.0,
+        "maximum": 170000.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "unknown"
+      },
+      "salary_evidence": {
+        "salary_currency": "USD",
+        "salary_period": "year",
+        "min_salary": 126000.0,
+        "max_salary": 170000.0,
+        "min_annual_salary": 126000.0,
+        "max_annual_salary": 170000.0
+      },
+      "skill_mentions": [
+        "SQL"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1036716672",
+      "provider": "TheirStack",
+      "title": "Digital Data Analyst",
+      "company": "Marc Jacobs",
+      "source_url": "https://marcjacobs.applytojob.com/apply/3mlALx2LWc/Digital-Data-Analyst?source=INDE&~=",
+      "posted_date": "2026-12-11",
+      "location": "New York, NY 10012",
+      "salary": {
+        "minimum": 80000.0,
+        "maximum": 80000.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "employer_disclosed"
+      },
+      "salary_evidence": {
+        "salary_string_raw": "$80,000 a year",
+        "salary_currency": "USD",
+        "salary_period": "year",
+        "min_salary": 80000.0,
+        "max_salary": 80000.0,
+        "min_annual_salary": 80000.0,
+        "max_annual_salary": 80000.0
+      },
+      "skill_mentions": [
+        "GA4",
+        "Google Tag Manager",
+        "SQL",
+        "BigQuery",
+        "Looker Studio",
+        "Excel"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1038165047",
+      "provider": "TheirStack",
+      "title": "Business & Data Analyst",
+      "company": "CAPGEMINI SERVICE SAS",
+      "source_url": "https://careers.capgemini.com/job/New-York,-NY-Business-&-Data-Analyst-NY-10001/1465661733/",
+      "posted_date": "2026-12-11",
+      "location": "New York, NY, US",
+      "salary": {
+        "minimum": 72000.0,
+        "maximum": 92000.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "unknown"
+      },
+      "salary_evidence": {
+        "salary_currency": "USD",
+        "min_annual_salary": 72000.0,
+        "max_annual_salary": 92000.0
+      },
+      "skill_mentions": [
+        "SQL",
+        "excel"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1036505089",
+      "provider": "TheirStack",
+      "title": "Senior Data Analyst, Global Rider",
+      "company": "Uber",
+      "source_url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305348",
+      "posted_date": "2026-12-11",
+      "location": "San Francisco, CA; New York City, NY",
+      "salary": {
+        "minimum": 167000.0,
+        "maximum": 167000.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "unknown"
+      },
+      "salary_evidence": {
+        "salary_currency": "USD",
+        "salary_period": "year",
+        "min_salary": 167000.0,
+        "max_salary": 167000.0,
+        "min_annual_salary": 167000.0,
+        "max_annual_salary": 167000.0
+      },
+      "skill_mentions": [
+        "SQL",
+        "Python",
+        "Tableau",
+        "Looker",
+        "Streamlit"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1035828260",
+      "provider": "TheirStack",
+      "title": "Senior Analyst-Data Science",
+      "company": "American Express",
+      "source_url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017933",
+      "posted_date": "2026-12-11",
+      "location": "New York, NY",
+      "salary": {
+        "minimum": 89250.0,
+        "maximum": 150250.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "employer_disclosed"
+      },
+      "salary_evidence": {
+        "salary_string_raw": "$89,250 - $150,250 a year",
+        "salary_currency": "USD",
+        "salary_period": "year",
+        "min_salary": 89250.0,
+        "max_salary": 150250.0,
+        "min_annual_salary": 89250.0,
+        "max_annual_salary": 150250.0
+      },
+      "skill_mentions": [
+        "Python",
+        "SQL",
+        "machine learning",
+        "regression",
+        "classification",
+        "clustering"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1036581022",
+      "provider": "TheirStack",
+      "title": "Senior Data Analyst",
+      "company": "Capgemini",
+      "source_url": "https://www.capgemini.com/jobs/614249-en_US_SAPBTP/",
+      "posted_date": "2026-12-11",
+      "location": "New York, NY 10003",
+      "salary": {
+        "minimum": 105000.0,
+        "maximum": 115000.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "employer_disclosed"
+      },
+      "salary_evidence": {
+        "salary_string_raw": "$105,000 - $115,000 a year",
+        "salary_currency": "USD",
+        "salary_period": "year",
+        "min_salary": 105000.0,
+        "max_salary": 115000.0,
+        "min_annual_salary": 105000.0,
+        "max_annual_salary": 115000.0
+      },
+      "skill_mentions": [
+        "SQL",
+        "Oracle",
+        "Snowflake",
+        "Collibra",
+        "Financial DMN Expertise",
+        "Data Modeling"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1038841172",
+      "provider": "TheirStack",
+      "title": "Business Data and Reporting Analyst (Provisional)",
+      "company": "The City University of New York",
+      "source_url": "https://www.linkedin.com/jobs/view/4501350390/",
+      "posted_date": "2026-12-11",
+      "location": "New York, NY",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "PeopleSoft"
+      ]
+    }
+  ],
+  "coverage": {
+    "start": "2026-10-15",
+    "end": "2026-12-13",
+    "distinct_employers": 13,
+    "known_employer_ads": 15,
+    "top_three_count": 5,
+    "top_three_percentage": 33.33,
+    "analyzed": 25,
+    "partial_matches": 0,
+    "rejected": 10,
+    "omitted": 0,
+    "unprocessed_records": 0,
+    "incomplete": false,
+    "cap_reached": true
+  }
+}

@@ -1,0 +1,1597 @@
+{
+  "summary": [
+    "The sample includes 20 confirmed Software Engineer ads from 14 identified employers in Texas.",
+    "Java and Python each appeared in 9 of 20 ads (45%).",
+    "Only one ad provided comparable pay, so validate the budget with additional salary disclosures."
+  ],
+  "status": "completed",
+  "request": {
+    "role": "Software Engineer",
+    "location": "Texas",
+    "seniority": null,
+    "work_mode": null,
+    "currency": "USD",
+    "country": "United States",
+    "country_code": "us",
+    "region": "Texas",
+    "city": null,
+    "required_skills": null,
+    "preferred_skills": null,
+    "exclusions": null,
+    "employment_type": null,
+    "minimum_years": null,
+    "maximum_years": null
+  },
+  "statistics": {
+    "retrieved_count": 20,
+    "duplicates_removed": 0,
+    "unique_count": 20,
+    "relevant_count": 20,
+    "analyzed_posting_ids": [
+      "theirstack:1039508668",
+      "theirstack:1037952784",
+      "theirstack:1037574583",
+      "theirstack:1038454257",
+      "theirstack:1037433944",
+      "theirstack:1037426424",
+      "theirstack:1038320654",
+      "theirstack:1037508018",
+      "theirstack:1037887828",
+      "theirstack:1039321369",
+      "theirstack:1039159927",
+      "theirstack:1038827554",
+      "theirstack:1037951286",
+      "theirstack:1037106124",
+      "theirstack:1037951284",
+      "theirstack:1037949259",
+      "theirstack:1037357746",
+      "theirstack:1038322259",
+      "theirstack:1039754988",
+      "theirstack:1039737850"
+    ],
+    "recency_days": 7,
+    "recent_count": 20,
+    "known_posting_dates": 20,
+    "usable_descriptions": 20,
+    "top_employers": [
+      {
+        "name": "Affirm",
+        "posting_ids": [
+          "theirstack:1037574583",
+          "theirstack:1037433944",
+          "theirstack:1037508018"
+        ],
+        "count": 3,
+        "percentage": 15.0
+      },
+      {
+        "name": "Archer",
+        "posting_ids": [
+          "theirstack:1037952784",
+          "theirstack:1038827554",
+          "theirstack:1037949259"
+        ],
+        "count": 3,
+        "percentage": 15.0
+      },
+      {
+        "name": "Amazon",
+        "posting_ids": [
+          "theirstack:1037426424",
+          "theirstack:1037357746"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "Deloitte",
+        "posting_ids": [
+          "theirstack:1037951286",
+          "theirstack:1037951284"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "Accruent",
+        "posting_ids": [
+          "theirstack:1037106124"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      }
+    ],
+    "skills": [
+      {
+        "name": "Java",
+        "posting_ids": [
+          "theirstack:1037952784",
+          "theirstack:1037887828",
+          "theirstack:1039159927",
+          "theirstack:1038827554",
+          "theirstack:1037106124",
+          "theirstack:1037949259",
+          "theirstack:1037357746",
+          "theirstack:1038322259",
+          "theirstack:1039754988"
+        ],
+        "count": 9,
+        "percentage": 45.0
+      },
+      {
+        "name": "Python",
+        "posting_ids": [
+          "theirstack:1037574583",
+          "theirstack:1038454257",
+          "theirstack:1037433944",
+          "theirstack:1037508018",
+          "theirstack:1037887828",
+          "theirstack:1039321369",
+          "theirstack:1039159927",
+          "theirstack:1038827554",
+          "theirstack:1037106124"
+        ],
+        "count": 9,
+        "percentage": 45.0
+      },
+      {
+        "name": "Kotlin",
+        "posting_ids": [
+          "theirstack:1037574583",
+          "theirstack:1037433944",
+          "theirstack:1037508018",
+          "theirstack:1037106124",
+          "theirstack:1037949259",
+          "theirstack:1039754988"
+        ],
+        "count": 6,
+        "percentage": 30.0
+      },
+      {
+        "name": "AWS",
+        "posting_ids": [
+          "theirstack:1037574583",
+          "theirstack:1037433944",
+          "theirstack:1037508018",
+          "theirstack:1039754988"
+        ],
+        "count": 4,
+        "percentage": 20.0
+      },
+      {
+        "name": "C++",
+        "posting_ids": [
+          "theirstack:1038320654",
+          "theirstack:1038827554",
+          "theirstack:1037357746",
+          "theirstack:1039754988"
+        ],
+        "count": 4,
+        "percentage": 20.0
+      },
+      {
+        "name": "Go",
+        "posting_ids": [
+          "theirstack:1038454257",
+          "theirstack:1038827554",
+          "theirstack:1037106124",
+          "theirstack:1039754988"
+        ],
+        "count": 4,
+        "percentage": 20.0
+      },
+      {
+        "name": "Kubernetes",
+        "posting_ids": [
+          "theirstack:1037574583",
+          "theirstack:1038454257",
+          "theirstack:1037433944",
+          "theirstack:1037508018"
+        ],
+        "count": 4,
+        "percentage": 20.0
+      },
+      {
+        "name": "MySQL",
+        "posting_ids": [
+          "theirstack:1039508668",
+          "theirstack:1037574583",
+          "theirstack:1037433944",
+          "theirstack:1037508018"
+        ],
+        "count": 4,
+        "percentage": 20.0
+      },
+      {
+        "name": "PostgreSQL",
+        "posting_ids": [
+          "theirstack:1039508668",
+          "theirstack:1038454257",
+          "theirstack:1039754988"
+        ],
+        "count": 3,
+        "percentage": 15.0
+      },
+      {
+        "name": "Amazon Web Services (AWS) CloudWatch Events",
+        "posting_ids": [
+          "theirstack:1037951286",
+          "theirstack:1037951284"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "Android",
+        "posting_ids": [
+          "theirstack:1037951286",
+          "theirstack:1037951284"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "Bluetooth",
+        "posting_ids": [
+          "theirstack:1037951286",
+          "theirstack:1037951284"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "C#",
+        "posting_ids": [
+          "theirstack:1037106124",
+          "theirstack:1037357746"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "CI/CD",
+        "posting_ids": [
+          "theirstack:1037951286",
+          "theirstack:1037951284"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "Flutter",
+        "posting_ids": [
+          "theirstack:1037951286",
+          "theirstack:1037951284"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "Git",
+        "posting_ids": [
+          "theirstack:1037949259",
+          "theirstack:1039737850"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "iOS",
+        "posting_ids": [
+          "theirstack:1037951286",
+          "theirstack:1037951284"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "Linux",
+        "posting_ids": [
+          "theirstack:1039321369",
+          "theirstack:1038322259"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "React",
+        "posting_ids": [
+          "theirstack:1038454257",
+          "theirstack:1039737850"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "REST APIs",
+        "posting_ids": [
+          "theirstack:1039159927",
+          "theirstack:1038827554"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "Terraform",
+        "posting_ids": [
+          "theirstack:1039321369",
+          "theirstack:1038322259"
+        ],
+        "count": 2,
+        "percentage": 10.0
+      },
+      {
+        "name": "Agile",
+        "posting_ids": [
+          "theirstack:1039159927"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "AI/ML models",
+        "posting_ids": [
+          "theirstack:1037426424"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Ansible",
+        "posting_ids": [
+          "theirstack:1039321369"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Apache Flink",
+        "posting_ids": [
+          "theirstack:1037952784"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Apache Spark",
+        "posting_ids": [
+          "theirstack:1037952784"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "architecture",
+        "posting_ids": [
+          "theirstack:1038320654"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "automation",
+        "posting_ids": [
+          "theirstack:1037426424"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "automation scripts",
+        "posting_ids": [
+          "theirstack:1039159927"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Azure",
+        "posting_ids": [
+          "theirstack:1039737850"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "C",
+        "posting_ids": [
+          "theirstack:1038320654"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Cassandra",
+        "posting_ids": [
+          "theirstack:1039508668"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Claude API",
+        "posting_ids": [
+          "theirstack:1039737850"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "data modeling",
+        "posting_ids": [
+          "theirstack:1039321369"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "data pipelines",
+        "posting_ids": [
+          "theirstack:1037887828"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "design patterns",
+        "posting_ids": [
+          "theirstack:1037426424"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "distributed systems",
+        "posting_ids": [
+          "theirstack:1037508018"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Docker",
+        "posting_ids": [
+          "theirstack:1038322259"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "dot Net",
+        "posting_ids": [
+          "theirstack:1039737850"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "GitHub Copilot",
+        "posting_ids": [
+          "theirstack:1039737850"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "GraphQL",
+        "posting_ids": [
+          "theirstack:1037887828"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "HDFS",
+        "posting_ids": [
+          "theirstack:1037952784"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "integration & test",
+        "posting_ids": [
+          "theirstack:1038320654"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "integration testing",
+        "posting_ids": [
+          "theirstack:1039159927"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "microservices",
+        "posting_ids": [
+          "theirstack:1038827554"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "MongoDB",
+        "posting_ids": [
+          "theirstack:1039508668"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "NoSQL",
+        "posting_ids": [
+          "theirstack:1037952784"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Object Oriented Design",
+        "posting_ids": [
+          "theirstack:1037357746"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Objective-C",
+        "posting_ids": [
+          "theirstack:1037949259"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Oracle",
+        "posting_ids": [
+          "theirstack:1039508668"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Perl",
+        "posting_ids": [
+          "theirstack:1037357746"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Rust",
+        "posting_ids": [
+          "theirstack:1037106124"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "scaling",
+        "posting_ids": [
+          "theirstack:1037426424"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "software development",
+        "posting_ids": [
+          "theirstack:1037426424"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "software life cycle development",
+        "posting_ids": [
+          "theirstack:1038320654"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Spring Boot",
+        "posting_ids": [
+          "theirstack:1037887828"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "SQL",
+        "posting_ids": [
+          "theirstack:1037952784"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "SQL Server",
+        "posting_ids": [
+          "theirstack:1039508668"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "Swift",
+        "posting_ids": [
+          "theirstack:1037949259"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "SwiftUI",
+        "posting_ids": [
+          "theirstack:1037949259"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "system architecture",
+        "posting_ids": [
+          "theirstack:1039321369"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "troubleshooting",
+        "posting_ids": [
+          "theirstack:1037426424"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      },
+      {
+        "name": "TypeScript",
+        "posting_ids": [
+          "theirstack:1038454257"
+        ],
+        "count": 1,
+        "percentage": 5.0
+      }
+    ],
+    "compensation": {
+      "currency": "USD",
+      "period": "year",
+      "sample_size": 1,
+      "supporting_posting_ids": [
+        "theirstack:1038454257"
+      ],
+      "disclosed_count": 1,
+      "predicted_count": 0,
+      "disclosure_percentage": 5.0,
+      "individual_observation": 171450.0,
+      "exclusions": {
+        "Unverified origin": [
+          "theirstack:1039508668",
+          "theirstack:1037952784",
+          "theirstack:1039159927",
+          "theirstack:1038827554",
+          "theirstack:1037949259"
+        ],
+        "No usable pay information": [
+          "theirstack:1037574583",
+          "theirstack:1037433944",
+          "theirstack:1037426424",
+          "theirstack:1038320654",
+          "theirstack:1037508018",
+          "theirstack:1037887828",
+          "theirstack:1039321369",
+          "theirstack:1037951286",
+          "theirstack:1037106124",
+          "theirstack:1037951284",
+          "theirstack:1037357746",
+          "theirstack:1038322259",
+          "theirstack:1039754988",
+          "theirstack:1039737850"
+        ]
+      },
+      "p25": null,
+      "median": null,
+      "p75": null
+    }
+  },
+  "insights": [
+    {
+      "finding": "20 of 20 dated ads appeared in the past week. These ads listed 14 distinct employer names. The top 3 employers accounted for 8 of 20 ads (40%).",
+      "confidence": "Medium",
+      "confidence_reason": "20 supporting ads across 14 known employers. 20 of 20 relevant ads had a posting date. Below the 30-ad threshold for high confidence.",
+      "supporting_count": 20,
+      "evidence_ids": [
+        "theirstack:1039508668",
+        "theirstack:1037952784",
+        "theirstack:1037574583",
+        "theirstack:1038454257",
+        "theirstack:1037433944",
+        "theirstack:1037426424",
+        "theirstack:1038320654",
+        "theirstack:1037508018",
+        "theirstack:1037887828",
+        "theirstack:1039321369",
+        "theirstack:1039159927",
+        "theirstack:1038827554",
+        "theirstack:1037951286",
+        "theirstack:1037106124",
+        "theirstack:1037951284",
+        "theirstack:1037949259",
+        "theirstack:1037357746",
+        "theirstack:1038322259",
+        "theirstack:1039754988",
+        "theirstack:1039737850"
+      ]
+    },
+    {
+      "finding": "Java appeared in 9 of 20 ads (45%).",
+      "confidence": "Low",
+      "confidence_reason": "9 supporting ads across 7 known employers. 20 of 20 relevant ads had a description. Fewer than 10 observations. One employer supplies at least a third of the support.",
+      "supporting_count": 9,
+      "evidence_ids": [
+        "theirstack:1037952784",
+        "theirstack:1037887828",
+        "theirstack:1039159927",
+        "theirstack:1038827554",
+        "theirstack:1037106124",
+        "theirstack:1037949259",
+        "theirstack:1037357746",
+        "theirstack:1038322259",
+        "theirstack:1039754988"
+      ]
+    },
+    {
+      "finding": "Python appeared in 9 of 20 ads (45%).",
+      "confidence": "Low",
+      "confidence_reason": "9 supporting ads across 7 known employers. 20 of 20 relevant ads had a description. Fewer than 10 observations. One employer supplies at least a third of the support.",
+      "supporting_count": 9,
+      "evidence_ids": [
+        "theirstack:1037574583",
+        "theirstack:1038454257",
+        "theirstack:1037433944",
+        "theirstack:1037508018",
+        "theirstack:1037887828",
+        "theirstack:1039321369",
+        "theirstack:1039159927",
+        "theirstack:1038827554",
+        "theirstack:1037106124"
+      ]
+    },
+    {
+      "finding": "Kotlin appeared in 6 of 20 ads (30%).",
+      "confidence": "Low",
+      "confidence_reason": "6 supporting ads across 4 known employers. 20 of 20 relevant ads had a description. Fewer than 10 observations. One employer accounts for 3 of 6 supporting ads.",
+      "supporting_count": 6,
+      "evidence_ids": [
+        "theirstack:1037574583",
+        "theirstack:1037433944",
+        "theirstack:1037508018",
+        "theirstack:1037106124",
+        "theirstack:1037949259",
+        "theirstack:1039754988"
+      ]
+    },
+    {
+      "finding": "One ad supplied a pay observation of $171,450 per year. It cannot establish a market benchmark.",
+      "confidence": "Low",
+      "confidence_reason": "1 supporting ad across 1 known employer. 1 of 20 relevant ads had comparable pay. Fewer than 10 observations. Most ads lack this evidence.",
+      "supporting_count": 1,
+      "evidence_ids": [
+        "theirstack:1038454257"
+      ]
+    }
+  ],
+  "recommendations": {
+    "title_reason": "This wording appears in 15 of 20 confirmed titles.",
+    "pay_action": "One observation cannot establish a band. Validate the internal range against more local disclosures for the same level before publishing pay.",
+    "skill_action": "Java and Python each appeared in 9 ads. Explain which the team uses day to day before requiring both.",
+    "hiring_action": "Lead with the work and location expectations so candidates can compare this vacancy with other recent ads.",
+    "suggested_title": "Software Engineer",
+    "salary_band": null,
+    "priority_skills": [
+      "Java",
+      "Python",
+      "Kotlin"
+    ],
+    "evidence_ids": [
+      "theirstack:1039508668",
+      "theirstack:1037952784",
+      "theirstack:1037574583",
+      "theirstack:1038454257",
+      "theirstack:1037433944",
+      "theirstack:1037426424",
+      "theirstack:1038320654",
+      "theirstack:1037508018",
+      "theirstack:1037887828",
+      "theirstack:1039321369",
+      "theirstack:1039159927",
+      "theirstack:1038827554",
+      "theirstack:1037951286",
+      "theirstack:1037106124",
+      "theirstack:1037951284",
+      "theirstack:1037949259",
+      "theirstack:1037357746",
+      "theirstack:1038322259",
+      "theirstack:1039754988",
+      "theirstack:1039737850"
+    ],
+    "limitations": [
+      "No salary band recommended. One observation cannot establish a band."
+    ]
+  },
+  "hiring_outlook": {
+    "category": "Hard to fill",
+    "reason": "20/20 ads appeared this week across 14 employers, suggesting strong competition for attention.",
+    "evidence_ids": [
+      "theirstack:1039508668",
+      "theirstack:1037952784",
+      "theirstack:1037574583",
+      "theirstack:1038454257",
+      "theirstack:1037433944",
+      "theirstack:1037426424",
+      "theirstack:1038320654",
+      "theirstack:1037508018",
+      "theirstack:1037887828",
+      "theirstack:1039321369",
+      "theirstack:1039159927",
+      "theirstack:1038827554",
+      "theirstack:1037951286",
+      "theirstack:1037106124",
+      "theirstack:1037951284",
+      "theirstack:1037949259",
+      "theirstack:1037357746",
+      "theirstack:1038322259",
+      "theirstack:1039754988",
+      "theirstack:1039737850"
+    ]
+  },
+  "run_notes": {
+    "analysis_date": "2026-12-13",
+    "record_cap": 24,
+    "analysis_warnings": [],
+    "omitted_ids": [],
+    "assessments": [
+      {
+        "posting_id": "theirstack:1039508668",
+        "title": "Chief Software Engineer, Database Architecture",
+        "location": "Austin, Texas, United States",
+        "source_url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/Chief-SW-Engineer_REF089194W",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037952784",
+        "title": "Senior Software Developer",
+        "location": "Austin, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4500562087/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037574583",
+        "title": "Software Engineer II, Backend",
+        "location": "Dallas, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4500539479/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1038454257",
+        "title": "Sr. Software Engineer",
+        "location": "Plano, Texas, United States",
+        "source_url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2031058EXTERNALENGLOBAL/Sr-Software-Engineer",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037433944",
+        "title": "Software Engineer II, Backend",
+        "location": "Houston, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4500549145/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037426424",
+        "title": "Software Dev Engineer, Amazon Leo",
+        "location": "Austin, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4501555727/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1038320654",
+        "title": "Software Engineer Sr - E3",
+        "location": "Houston, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4488974727/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037508018",
+        "title": "Software Engineer I, Backend",
+        "location": "Austin, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4500552059/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037887828",
+        "title": "Senior Staff Software Engineer - Video Platform and Visualization",
+        "location": "Austin, TX 78702",
+        "source_url": "https://careers.newscorp.com/austin-tx/senior-staff-software-engineer-video-platform-and-visualization/7C5A82840E444E588D180A6CFA9F6976/job/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1039321369",
+        "title": "Sr Software Engineer- Storage",
+        "location": "San Antonio, TX",
+        "source_url": "https://careers-heb.icims.com/jobs/243817/sr-software-engineer--storage/job",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1039159927",
+        "title": "Summer 2027 FinTech Platforms Software Engineer Internship",
+        "location": "Frisco, Texas, United States",
+        "source_url": "https://careers.t-mobile.com/summer-2027-fintech-platforms-software-engineer-internship/job/9BF4B9F66F66BB8E27FD39213CAD49D4",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1038827554",
+        "title": "Senior Platform Software Engineer (Distributed Systems, Identity and Access Management)",
+        "location": "Austin, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4491385310/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037951286",
+        "title": "Mobile Developer - Project Software Engineer III",
+        "location": "Houston, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4501592530/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037106124",
+        "title": "Associate Software Engineer",
+        "location": "Austin, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4501560566/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037951284",
+        "title": "Mobile Developer - Project Software Engineer III",
+        "location": "San Antonio, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4501582885/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037949259",
+        "title": "Lead Software Engineer - iOS Lead (Commercial & Community Banking)",
+        "location": "Plano, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4500539975/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1037357746",
+        "title": "Software Development Engineer, Amazon Fulfillment Technologies (AFT) - Platform Engineering & Services",
+        "location": "Austin, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4501574107/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1038322259",
+        "title": "Software Developer 4",
+        "location": "Austin, TX",
+        "source_url": "https://www.linkedin.com/jobs/view/4437617932/",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1039754988",
+        "title": "Senior Software Engineer, Java (Multi-Cloud Platform)",
+        "location": "Austin, TX",
+        "source_url": "https://job-boards.greenhouse.io/ninjaone/jobs/4510322009",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      },
+      {
+        "posting_id": "theirstack:1039737850",
+        "title": "Full Stack Software Developer",
+        "location": "Dallas, GA; Dallas, TX; Alpharetta, GA",
+        "source_url": "https://cognizant.taleo.net/careersection/cam/jobdetail.ftl?job=00071356391&lang=en",
+        "status": "confirmed",
+        "reasons": [
+          "Semantic role, title and location match"
+        ],
+        "duplicates": []
+      }
+    ],
+    "original_request": "Engineer in Texas",
+    "clarifications": [
+      {
+        "questions": [
+          "Could you please specify the engineering discipline (e.g., Software, Mechanical, Civil)?"
+        ],
+        "answer": "Software engineering across the whole state of Texas. Any seniority or work mode. Use USD for pay."
+      }
+    ],
+    "search_attempts": [
+      {
+        "plan": {
+          "title_variants": [
+            "Software Engineer",
+            "Software Developer",
+            "Backend Engineer",
+            "Full Stack Developer"
+          ],
+          "location": "Texas",
+          "country_code": "us",
+          "start_date": "2026-11-14",
+          "end_date": "2026-12-13",
+          "target_count": 20,
+          "work_mode": null,
+          "description_terms": null,
+          "country_wide": false,
+          "employment_filter": null
+        },
+        "provider": "TheirStack",
+        "status": "success",
+        "provider_total": 3810,
+        "retrieved_count": 20,
+        "retry_count": 0,
+        "error": null
+      }
+    ],
+    "search_expansions": 0,
+    "postings_analyzed": 20,
+    "duplicates_removed": 0,
+    "assumptions": [
+      "Only confirmed ads contribute to market figures. Skill extraction covers up to six mentions in the first 4,000 characters.",
+      "Raw pay text is a disclosure proxy. Estimates, unverified amounts and one-sided pay are excluded from comparisons.",
+      "Use range midpoints and inclusive quartiles. Annual factors for weeks, biweeks, months and quarters are 52, 26, 12 and 4.",
+      "Keep hourly and daily pay separate. Use requested currency or largest comparable group without FX conversion."
+    ],
+    "warnings": [],
+    "limitations": [
+      "Ads indicate advertised demand. They cannot establish candidate supply, actual hires or time to hire.",
+      "A single opening may appear in multiple locations. This sample does not measure all vacancies.",
+      "Ads with comparable pay may differ from those without it."
+    ]
+  },
+  "sources": [
+    {
+      "posting_id": "theirstack:1039508668",
+      "provider": "TheirStack",
+      "title": "Chief Software Engineer, Database Architecture",
+      "company": "Visa",
+      "source_url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/Chief-SW-Engineer_REF089194W",
+      "posted_date": "2026-12-12",
+      "location": "Austin, Texas, United States",
+      "salary": {
+        "minimum": 195900.0,
+        "maximum": 314000.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "unknown"
+      },
+      "salary_evidence": {
+        "salary_currency": "USD",
+        "salary_period": "year",
+        "min_salary": 195900.0,
+        "max_salary": 314000.0,
+        "min_annual_salary": 195900.0,
+        "max_annual_salary": 314000.0
+      },
+      "skill_mentions": [
+        "PostgreSQL",
+        "Oracle",
+        "SQL Server",
+        "MySQL",
+        "Cassandra",
+        "MongoDB"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037952784",
+      "provider": "TheirStack",
+      "title": "Senior Software Developer",
+      "company": "Archer",
+      "source_url": "https://www.linkedin.com/jobs/view/4500562087/",
+      "posted_date": "2026-12-12",
+      "location": "Austin, TX",
+      "salary": {
+        "minimum": 79800.0,
+        "maximum": 178100.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "unknown"
+      },
+      "salary_evidence": {
+        "salary_currency": "USD",
+        "salary_period": "year",
+        "min_salary": 79800.0,
+        "max_salary": 178100.0,
+        "min_annual_salary": 79800.0,
+        "max_annual_salary": 178100.0
+      },
+      "skill_mentions": [
+        "Java",
+        "Apache Flink",
+        "Apache Spark",
+        "SQL",
+        "NoSQL",
+        "HDFS"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037574583",
+      "provider": "TheirStack",
+      "title": "Software Engineer II, Backend",
+      "company": "Affirm",
+      "source_url": "https://www.linkedin.com/jobs/view/4500539479/",
+      "posted_date": "2026-12-12",
+      "location": "Dallas, TX",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Python",
+        "Kotlin",
+        "AWS",
+        "MySQL",
+        "Kubernetes"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1038454257",
+      "provider": "TheirStack",
+      "title": "Sr. Software Engineer",
+      "company": "Cisco Systems, Inc.",
+      "source_url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2031058EXTERNALENGLOBAL/Sr-Software-Engineer",
+      "posted_date": "2026-12-12",
+      "location": "Plano, Texas, United States",
+      "salary": {
+        "minimum": 139300.0,
+        "maximum": 203600.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "employer_disclosed"
+      },
+      "salary_evidence": {
+        "salary_string_raw": "$139,300.00 to $203,600.00",
+        "salary_currency": "USD",
+        "min_annual_salary": 139300.0,
+        "max_annual_salary": 203600.0
+      },
+      "skill_mentions": [
+        "React",
+        "TypeScript",
+        "Python",
+        "Golang",
+        "Kubernetes",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037433944",
+      "provider": "TheirStack",
+      "title": "Software Engineer II, Backend",
+      "company": "Affirm",
+      "source_url": "https://www.linkedin.com/jobs/view/4500549145/",
+      "posted_date": "2026-12-12",
+      "location": "Houston, TX",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Python",
+        "Kotlin",
+        "AWS",
+        "MySQL",
+        "Kubernetes"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037426424",
+      "provider": "TheirStack",
+      "title": "Software Dev Engineer, Amazon Leo",
+      "company": "Amazon",
+      "source_url": "https://www.linkedin.com/jobs/view/4501555727/",
+      "posted_date": "2026-12-12",
+      "location": "Austin, TX",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "AI/ML models",
+        "automation",
+        "troubleshooting",
+        "software development",
+        "design patterns",
+        "scaling"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1038320654",
+      "provider": "TheirStack",
+      "title": "Software Engineer Sr - E3",
+      "company": "Lockheed Martin",
+      "source_url": "https://www.linkedin.com/jobs/view/4488974727/",
+      "posted_date": "2026-12-12",
+      "location": "Houston, TX",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "C",
+        "C++",
+        "software life cycle development",
+        "architecture",
+        "integration & test"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037508018",
+      "provider": "TheirStack",
+      "title": "Software Engineer I, Backend",
+      "company": "Affirm",
+      "source_url": "https://www.linkedin.com/jobs/view/4500552059/",
+      "posted_date": "2026-12-12",
+      "location": "Austin, TX",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Python",
+        "Kotlin",
+        "distributed systems",
+        "AWS",
+        "MySQL",
+        "Kubernetes"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037887828",
+      "provider": "TheirStack",
+      "title": "Senior Staff Software Engineer - Video Platform and Visualization",
+      "company": "News Corp",
+      "source_url": "https://careers.newscorp.com/austin-tx/senior-staff-software-engineer-video-platform-and-visualization/7C5A82840E444E588D180A6CFA9F6976/job/",
+      "posted_date": "2026-12-12",
+      "location": "Austin, TX 78702",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Java",
+        "Spring Boot",
+        "Python",
+        "GraphQL",
+        "data pipelines"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1039321369",
+      "provider": "TheirStack",
+      "title": "Sr Software Engineer- Storage",
+      "company": "H-E-B",
+      "source_url": "https://careers-heb.icims.com/jobs/243817/sr-software-engineer--storage/job",
+      "posted_date": "2026-12-12",
+      "location": "San Antonio, TX",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "system architecture",
+        "data modeling",
+        "Linux",
+        "Terraform",
+        "Ansible",
+        "Python"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1039159927",
+      "provider": "TheirStack",
+      "title": "Summer 2027 FinTech Platforms Software Engineer Internship",
+      "company": "T-MOBILE USA, Inc.",
+      "source_url": "https://careers.t-mobile.com/summer-2027-fintech-platforms-software-engineer-internship/job/9BF4B9F66F66BB8E27FD39213CAD49D4",
+      "posted_date": "2026-12-12",
+      "location": "Frisco, Texas, United States",
+      "salary": {
+        "minimum": 27.0,
+        "maximum": 27.0,
+        "currency": "USD",
+        "period": "hour",
+        "source": "unknown"
+      },
+      "salary_evidence": {
+        "salary_currency": "USD",
+        "salary_period": "hour",
+        "min_salary": 27.0,
+        "max_salary": 27.0,
+        "min_annual_salary": 56160.0,
+        "max_annual_salary": 56160.0
+      },
+      "skill_mentions": [
+        "Java",
+        "Python",
+        "REST APIs",
+        "Agile",
+        "automation scripts",
+        "integration testing"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1038827554",
+      "provider": "TheirStack",
+      "title": "Senior Platform Software Engineer (Distributed Systems, Identity and Access Management)",
+      "company": "Archer",
+      "source_url": "https://www.linkedin.com/jobs/view/4491385310/",
+      "posted_date": "2026-12-12",
+      "location": "Austin, TX",
+      "salary": {
+        "minimum": 92500.0,
+        "maximum": 209500.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "unknown"
+      },
+      "salary_evidence": {
+        "salary_currency": "USD",
+        "salary_period": "year",
+        "min_salary": 92500.0,
+        "max_salary": 209500.0,
+        "min_annual_salary": 92500.0,
+        "max_annual_salary": 209500.0
+      },
+      "skill_mentions": [
+        "Java",
+        "Go",
+        "C++",
+        "Python",
+        "REST APIs",
+        "microservices"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037951286",
+      "provider": "TheirStack",
+      "title": "Mobile Developer - Project Software Engineer III",
+      "company": "Deloitte",
+      "source_url": "https://www.linkedin.com/jobs/view/4501592530/",
+      "posted_date": "2026-12-12",
+      "location": "Houston, TX",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Flutter",
+        "iOS",
+        "Android",
+        "CI/CD",
+        "Bluetooth",
+        "Amazon Web Services (AWS) CloudWatch Events"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037106124",
+      "provider": "TheirStack",
+      "title": "Associate Software Engineer",
+      "company": "Accruent",
+      "source_url": "https://www.linkedin.com/jobs/view/4501560566/",
+      "posted_date": "2026-12-12",
+      "location": "Austin, TX",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Python",
+        "Java",
+        "C#",
+        "Go",
+        "Rust",
+        "Kotlin"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037951284",
+      "provider": "TheirStack",
+      "title": "Mobile Developer - Project Software Engineer III",
+      "company": "Deloitte",
+      "source_url": "https://www.linkedin.com/jobs/view/4501582885/",
+      "posted_date": "2026-12-12",
+      "location": "San Antonio, TX",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Flutter",
+        "iOS",
+        "Android",
+        "CI/CD",
+        "Bluetooth",
+        "Amazon Web Services (AWS) CloudWatch Events"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037949259",
+      "provider": "TheirStack",
+      "title": "Lead Software Engineer - iOS Lead (Commercial & Community Banking)",
+      "company": "Archer",
+      "source_url": "https://www.linkedin.com/jobs/view/4500539975/",
+      "posted_date": "2026-12-12",
+      "location": "Plano, TX",
+      "salary": {
+        "minimum": 140000.0,
+        "maximum": 200000.0,
+        "currency": "USD",
+        "period": "year",
+        "source": "unknown"
+      },
+      "salary_evidence": {
+        "salary_currency": "USD",
+        "salary_period": "year",
+        "min_salary": 140000.0,
+        "max_salary": 200000.0,
+        "min_annual_salary": 140000.0,
+        "max_annual_salary": 200000.0
+      },
+      "skill_mentions": [
+        "Swift",
+        "SwiftUI",
+        "Objective-C",
+        "Java",
+        "Kotlin",
+        "Git"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1037357746",
+      "provider": "TheirStack",
+      "title": "Software Development Engineer, Amazon Fulfillment Technologies (AFT) - Platform Engineering & Services",
+      "company": "Amazon",
+      "source_url": "https://www.linkedin.com/jobs/view/4501574107/",
+      "posted_date": "2026-12-12",
+      "location": "Austin, TX",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "C#",
+        "C++",
+        "Java",
+        "Perl",
+        "Object Oriented Design"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1038322259",
+      "provider": "TheirStack",
+      "title": "Software Developer 4",
+      "company": "Oracle",
+      "source_url": "https://www.linkedin.com/jobs/view/4437617932/",
+      "posted_date": "2026-12-12",
+      "location": "Austin, TX",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Java",
+        "Linux",
+        "Terraform",
+        "Docker"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1039754988",
+      "provider": "TheirStack",
+      "title": "Senior Software Engineer, Java (Multi-Cloud Platform)",
+      "company": "NinjaRMM",
+      "source_url": "https://job-boards.greenhouse.io/ninjaone/jobs/4510322009",
+      "posted_date": "2026-12-12",
+      "location": "Austin, TX",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Java",
+        "Kotlin",
+        "C++",
+        "Golang",
+        "Postgres",
+        "AWS"
+      ]
+    },
+    {
+      "posting_id": "theirstack:1039737850",
+      "provider": "TheirStack",
+      "title": "Full Stack Software Developer",
+      "company": "Cognizant",
+      "source_url": "https://cognizant.taleo.net/careersection/cam/jobdetail.ftl?job=00071356391&lang=en",
+      "posted_date": "2026-12-12",
+      "location": "Dallas, GA; Dallas, TX; Alpharetta, GA",
+      "salary": null,
+      "salary_evidence": null,
+      "skill_mentions": [
+        "Azure",
+        "React Js",
+        "dot Net",
+        "Claude API",
+        "GitHub Copilot",
+        "Git"
+      ]
+    }
+  ],
+  "coverage": {
+    "start": "2026-11-14",
+    "end": "2026-12-13",
+    "distinct_employers": 14,
+    "known_employer_ads": 20,
+    "top_three_count": 8,
+    "top_three_percentage": 40.0,
+    "analyzed": 20,
+    "partial_matches": 0,
+    "rejected": 0,
+    "omitted": 0,
+    "unprocessed_records": 0,
+    "incomplete": false,
+    "cap_reached": false
+  }
+}
